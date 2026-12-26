@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3302 // ARCHIVE</title>
+
+<style>
+body {
+  background: #080808;
+  color: #bdbdbd;
+  font-family: monospace;
+  text-align: center;
+  padding: 50px 15px;
+}
+
+h1 {
+  color: #eeeeee;
+  letter-spacing: 8px;
+}
+
+.box {
+  border: 1px solid #444;
+  padding: 25px;
+  max-width: 450px;
+  margin: 40px auto;
+}
+
+button {
+  background: #171717;
+  color: white;
+  border: 1px solid #777;
+  padding: 14px 25px;
+  font-family: monospace;
+}
+</style>
+</head>
+
+<body>
+
+<h1>CICADA 3302</h1>
+<p>ARCHIVE 001</p>
+
+<div class="box">
+  <p>TRANSMISSION RECOVERED</p>
+  <p>THE SIGNAL IS STILL ACTIVE.</p>
+
+  <p>Decode this message:</p>
+
+  <h2>01010100 01001000 01000101</h2>
+
+  <button onclick="reveal()">DECRYPT</button>
+
+  <p id="answer"></p>
+</div>
+
+<script>
+function reveal() {
+  document.getElementById("answer").innerText =
+  "THE NEXT SIGNAL IS HIDDEN.";
+}
+</script>
+
+</
+body>
+</html>
